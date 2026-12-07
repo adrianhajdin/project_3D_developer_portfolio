@@ -51,18 +51,20 @@ Last updated: 2026-12-07
 | Property | Class |
 | --- | --- |
 | Background | `bg-tertiary` |
-| Border | None |
+| Border | `border border-white/10` |
 | Border radius | `rounded-2xl` |
 | Text — primary | `text-white` |
 | Text — secondary | `text-secondary` |
-| Spacing | `p-5`; content sections use `mt-5` and `mt-4` |
+| Spacing | `p-5`; cards use `gap-6` in the responsive project grid |
 | Hover state | `group-hover:bg-black` on the project link label |
-| Shadow | None |
+| Shadow | `shadow-card` |
 | Accent usage | Existing tag gradients |
 
 **Pattern notes:** The project preview is a semantic external link with a
 visible “View project” label. Keep descriptive alt text and
-`rel="noopener noreferrer"` for new-tab links.
+`rel="noopener noreferrer"` for new-tab links. Keep projects visible without
+requiring an in-view animation trigger; the long project section can exceed the
+viewport height and otherwise remain below animation thresholds.
 
 ### Testimonial Card
 
