@@ -47,11 +47,12 @@ const About = () => {
         variants={fadeIn("", "", 0.1, 1)}
         className='mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]'
       >
-        I'm a skilled software developer with experience in TypeScript and
-        JavaScript, and expertise in frameworks like React, Node.js, and
-        Three.js. I'm a quick learner and collaborate closely with clients to
-        create efficient, scalable, and user-friendly solutions that solve
-        real-world problems. Let's work together to bring your ideas to life!
+        I'm Moshood Onabanji Raji, a software engineer and technical lead
+        building web and mobile products from the ground up. I lead product
+        development at I-Lotus Homes and RJB Xclusive, work directly with
+        Shopify store owners on builds, optimization, SEO, migrations, and
+        ongoing maintenance, and contribute to open-source communities. I enjoy
+        turning complex ideas into reliable, user-friendly products.
       </motion.p>
 
       <div className='mt-20 flex flex-wrap gap-10'>
